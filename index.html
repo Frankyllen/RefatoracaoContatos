@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refatoração Google Contatos - IHC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Google Contatos <small style="font-size: 0.5em; color: #5f6368;">(Refatoração: Manipulação Direta)</small></h1>
+    </header>
+
+    <main class="container">
+        <!-- ÁREA DE MARCADORES (DROPZONES) -->
+        <aside class="sidebar">
+            <h3>Marcadores</h3>
+            <div class="dropzone" data-label="Trabalho">Trabalho</div>
+            <div class="dropzone" data-label="Família">Família</div>
+            <div class="dropzone" data-label="Amigos">Amigos</div>
+        </aside>
+
+        <!-- ÁREA DE CONTATOS (DRAGGABLES) -->
+        <section class="contacts-grid">
+            <h3>Seus Contatos</h3>
+            <div class="grid-wrapper">
+                <div class="contact-card" draggable="true" id="c1">
+                    <div class="avatar" style="background-color: #1a73e8;">AM</div>
+                    <span>Ana Maria</span>
+                </div>
+                <div class="contact-card" draggable="true" id="c2">
+                    <div class="avatar" style="background-color: #d93025;">JS</div>
+                    <span>João Silva</span>
+                </div>
+                <div class="contact-card" draggable="true" id="c3">
+                    <div class="avatar" style="background-color: #f2a600;">RC</div>
+                    <span>Ricardo Costa</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- O Script deve vir por último para garantir que o HTML já carregou -->
+    <script src="script.js"></script>
+</body>
+</html>
